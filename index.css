@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1f2937;
+  font-family: "Karla", sans-serif;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  color: white;
+}
+
+.green-text {
+  color: #4adf86;
+}
+
+p {
+  color: #cccccc;
+}
+
+label {
+  color: inherit;
+}
+
+#length-el {
+  width: 70px;
+}
+
+.checkbox-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+#generate-button {
+  background-color: #10b981;
+  color: inherit;
+  margin-top: 25px;
+  padding: 10px;
+  border-radius: 5px;
+}

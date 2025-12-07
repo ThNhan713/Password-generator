@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>PassGen</title>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <h1>Generate a <span class="green-text">random password</span></h1>
+    <p>Never use a weak password again</p>
+    <label for="length-el"
+      >Length: <input type="number" id="length-el" placeholder="8"
+    /></label>
+    <div class="checkbox-container">
+      <label for="includes-number">
+        <input
+          type="checkbox"
+          name="includes-number"
+          value="includes-number"
+          id="includes-number"
+        />
+        Includes numbers
+      </label>
+      <label for="includes-special">
+        <input
+          type="checkbox"
+          name="includes-special"
+          value="includes-special"
+          id="includes-special"
+        />
+        Includes special characters
+      </label>
+    </div>
+    <button id="generate-button">Generate password</button>
+    <script src="index.js"></script>
+  </body>
+</html>
