@@ -15,7 +15,7 @@
     <h1>Generate a <span class="green-text">random password</span></h1>
     <p>Never use a weak password again</p>
     <label for="length-el"
-      >Length: <input type="number" id="length-el" placeholder="8"
+      >Length: <input type="number" id="length-el" min="8" max="64" value="15"
     /></label>
     <div class="checkbox-container">
       <label for="includes-number">
@@ -24,6 +24,7 @@
           name="includes-number"
           value="includes-number"
           id="includes-number"
+          checked
         />
         Includes numbers
       </label>
@@ -33,11 +34,17 @@
           name="includes-special"
           value="includes-special"
           id="includes-special"
+          checked
         />
         Includes special characters
       </label>
     </div>
     <button id="generate-button">Generate password</button>
+    <hr />
+    <div class="password-container">
+      <p class="password" id="password-1">Tenno sho</p>
+      <p class="password" id="password-2">Arima kinen</p>
+    </div>
     <script src="index.js"></script>
   </body>
 </html>

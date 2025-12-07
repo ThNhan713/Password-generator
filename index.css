@@ -11,6 +11,8 @@ body {
 
 h1 {
   color: white;
+  font-weight: bold;
+  margin-bottom: 10px;
 }
 
 .green-text {
@@ -19,6 +21,8 @@ h1 {
 
 p {
   color: #cccccc;
+  margin-top: 10px;
+  margin-bottom: 50px;
 }
 
 label {
@@ -27,6 +31,8 @@ label {
 
 #length-el {
   width: 70px;
+  border-radius: 4px;
+  padding: 5px;
 }
 
 .checkbox-container {
@@ -39,7 +45,40 @@ label {
 #generate-button {
   background-color: #10b981;
   color: inherit;
-  margin-top: 25px;
+  margin-top: 40px;
   padding: 10px;
   border-radius: 5px;
+  font-weight: 700;
+}
+
+#generate-button:focus {
+  border: 2px solid rgb(15, 142, 216);
+}
+
+#generate-button:active {
+  background-color: #0b9e6d;
+}
+
+.password-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.password {
+  background-color: #273549;
+  color: #55f991;
+  min-width: 10rem;
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+hr {
+  border: 1px solid #2f3e53;
+  height: 1px;
+  width: 20%;
+  margin-top: 25px;
 }
