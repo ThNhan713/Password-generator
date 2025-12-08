@@ -124,9 +124,24 @@ generateButton.addEventListener("click", () => {
 });
 
 let lengthInput = document.getElementById("length-el");
+let errorMessage = document.getElementById("error-message");
+
+const min_length = 8;
+const max_length = 64;
 
 lengthInput.addEventListener("keyup", () => {
-  length = parseInt(lengthInput.value) || 15;
+  const inputValue = parseInt(lengthInput.value);
+  const isValid = inputValue >= min_length && inputValue <= max_length;
+  if (isValid) {
+    errorMessage.textContent = "";
+    length = inputValue;
+    generateButton.disabled = false;
+  } else {
+    errorMessage.textContent =
+      "Please enter a password length betwenn 8 and 64";
+    generateButton.disabled = true;
+    length = 15;
+  }
 });
 
 let numberCheckbox = document.getElementById("includes-number");

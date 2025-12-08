@@ -46,9 +46,10 @@ label {
   background-color: #10b981;
   color: inherit;
   margin-top: 40px;
-  padding: 10px;
+  padding: 15px;
   border-radius: 5px;
   font-weight: 700;
+  border: none;
 }
 
 #generate-button:focus {
@@ -57,6 +58,10 @@ label {
 
 #generate-button:active {
   background-color: #0b9e6d;
+}
+
+#generate-button:disabled {
+  background-color: #3d4d47;
 }
 
 .password-container {
@@ -81,4 +86,9 @@ hr {
   height: 1px;
   width: 20%;
   margin-top: 25px;
+}
+
+#error-message {
+  margin-top: 15px;
+  color: rgb(197, 19, 19);
 }
